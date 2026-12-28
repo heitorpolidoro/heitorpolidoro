@@ -37,8 +37,8 @@ Deep expertise in Python (FastAPI, Django) and Elixir (Phoenix/OTP), with TypeSc
 <div align="center">
 
 ### 🔭 I’m currently working on:
-[![Apras](https://img.shields.io/badge/apras-Sistema_de_Gestão_de_Controle_de_Tarefas-lightgreen)](https://github.com/heitorpolidoro/apras)<br>
-[![Cash_Lens](https://img.shields.io/badge/cash__lens-Personal_finance_tracking_and_analysis_built_with_Elixir_and_Phoenix.-lightgreen)](https://github.com/heitorpolidoro/cash_lens) 
+[![Janus](https://img.shields.io/badge/janus-No_description-lightgreen)](https://github.com/heitorpolidoro/janus)<br>
+[![Apras](https://img.shields.io/badge/apras-Sistema_de_Gestão_de_Controle_de_Tarefas-lightgreen)](https://github.com/heitorpolidoro/apras) 
 </div>
 
 <!-- working_on: ends -->
